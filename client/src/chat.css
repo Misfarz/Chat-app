@@ -1,0 +1,197 @@
+/* ========= RESET ========= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ========= PAGE ========= */
+body {
+  background: #e5e7eb;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* ========= CHAT BOX ========= */
+.chat-wrapper {
+  width: 380px;
+  height: 560px;
+  background: #ffffff;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 6px 28px rgba(0, 0, 0, 0.08);
+  border: 1px solid #d3d8df;
+}
+
+/* ========= MESSAGES AREA ========= */
+#message-container {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+  background: #f7f9fc;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#message-container::-webkit-scrollbar {
+  width: 6px;
+}
+
+#message-container::-webkit-scrollbar-thumb {
+  background: #c9ced6;
+  border-radius: 4px;
+}
+
+/* ========= BUBBLES ========= */
+.message {
+  max-width: 75%;
+  padding: 10px 14px;
+  border-radius: 12px;
+  word-break: break-word;
+  border: 1px solid transparent;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;   /* spacing between text + timestamp */
+}
+
+/* Text */
+.msg-text {
+  font-size: 15px;
+  line-height: 1.35;
+}
+
+/* Timestamp */
+.msg-time {
+  font-size: 11px;
+  opacity: 0.7;
+  text-align: right;
+  margin-top: 2px;
+  user-select: none;
+}
+
+/* Received → Left */
+.received {
+  align-self: flex-start;
+  background: grey;
+  border-color: #d3d8df;
+  border-top-left-radius: 4px;
+  color: whitesmoke;
+}
+
+/* Sent → Right */
+.sent {
+  align-self: flex-end;
+  background: #4f7eff;
+  border-top-right-radius: 4px;
+  color: white;
+  box-shadow: 0 4px 14px rgba(79, 126, 255, 0.3);
+}
+
+/* ========= FORM (SEND) ========= */
+.composer {
+  padding: 12px;
+  display: flex;
+  gap: 8px;
+  border-top: 1px solid #d3d8df;
+  background: #fff;
+}
+
+.composer input {
+  flex: 1;
+  padding: 12px;
+  font-size: 15px;
+  border-radius: 20px;
+  border: 1px solid #c5ccd3;
+  outline: none;
+  background: #f1f5f9;
+  transition: border 0.2s;
+}
+
+.composer input:focus {
+  border-color: #4f7eff;
+}
+
+.composer button {
+  padding: 10px 16px;
+  border: none;
+  background: #4f7eff;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.composer button:hover {
+  background: #4066d6;
+}
+
+.composer button:active {
+  transform: scale(0.97);
+}
+
+/* ========= ROOM JOIN ========= */
+.join-room {
+  padding: 12px;
+  display: flex;
+  gap: 8px;
+  border-top: 1px solid #d3d8df;
+  background: #ffffff;
+}
+
+.join-room input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #c5ccd3;
+  background: #f1f5f9;
+  border-radius: 12px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.join-room input:focus {
+  border-color: #4f7eff;
+}
+
+.join-room button {
+  padding: 10px 14px;
+  border: none;
+  background: #22a559;
+  color: white;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.join-room button:hover {
+  background: #1c8f4b;
+}
+
+.join-room button:active {
+  transform: scale(0.97);
+}
+
+.other-text {
+
+    align-self: center;
+  background: #dfe6f3;
+  color: #374151;
+  font-size: 13px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  margin: 6px 0;
+  border: 1px solid #c5ccd3;
+  opacity: 0.9;
+  user-select: none;
+
+} 
